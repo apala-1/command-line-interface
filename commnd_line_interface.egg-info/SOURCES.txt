@@ -1,0 +1,8 @@
+app.py
+setup.py
+commnd_line_interface.egg-info/PKG-INFO
+commnd_line_interface.egg-info/SOURCES.txt
+commnd_line_interface.egg-info/dependency_links.txt
+commnd_line_interface.egg-info/entry_points.txt
+commnd_line_interface.egg-info/requires.txt
+commnd_line_interface.egg-info/top_level.txt
